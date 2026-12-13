@@ -10,3 +10,5 @@
 # export
   - `docker-compose run gitbook build` to export gitbook documents as html (at `./_build/`).
   - `docker-compose run gitbook pdf|epub|mobi` to export gitbook documents as pdf|epub|mobi (at `./_exoport/`).
+
+<!-- test marker: added by Claude on 2026-12-13 -->
